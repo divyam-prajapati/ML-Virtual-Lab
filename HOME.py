@@ -1,7 +1,5 @@
 import streamlit as st
 
-import utils.transport
-import utils.session
 st.set_page_config(
     page_title="VLAB",
     page_icon="📈",
